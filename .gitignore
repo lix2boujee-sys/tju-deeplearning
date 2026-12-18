@@ -1,0 +1,11 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Keep local reruns and course submissions out of the public repository
+rerun/
+*.docx
+*.pdf
+*.zip
